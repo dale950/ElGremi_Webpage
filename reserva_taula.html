@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Reserva taula | El Gremi Tarragona</title>
+    <meta name="description" content="Reserva la teva taula a El 
+    Gremi (Tarragona) amb el formulari: indica nom, telèfon, 
+    nombre de persones i si és un event especial.">
+    <meta name="copyright" content="El Gremi Tarragona 2026" />
+    <link rel="icon" type="image/x-icon" href="Logo-mini.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="CSS/default.css">
+</head>
+<body>
+       <header>
+        <img class="logo" src="img/Logo-golden.png" alt="Logo-elgremi">
+        <a href="index.html" class="nom-marca">El Gremi</a>
+        <nav>
+            <a href="qui-som.html">Qui som?</a>
+            <a href="carta.html">Carta</a>
+            <a href="events.html">Events</a>
+            <a href="reserva_taula.html">Reserva Taula</a>
+        </nav>
+    </header>
+    <main>
+    <h1>Formulari per reservar taula</h1>
+    <form class="reserva-form" action="example.php">
+        <fieldset class="camps-informacio">
+            <div class="camp">
+                <label for="nom">Nom:</label>
+                <input type="text" id="nom" name="nom" required>
+            </div>
+            <div class="camp">
+                <label for="telefon">Teléfon:</label>
+                <input type="tel" id="telefon" name="telefon" required>
+            </div>
+            <div class="camp">
+                <label for="email">Email de contacte:</label>
+                <input type="email" id="email" name="email" placeholder="nom@ejemple.com">
+            </div>
+            <div class="camp">
+                <label for="num">Numero de persones:</label>
+                <input type="number" id="num" name="nombrepersones">
+            </div>
+            <div class="camp">
+                <label for="event">Event especial?:</label>
+                <input type="text" id="event" name="event" value="Cap">
+            </div>
+        </fieldset>
+        <div class="camp-privacitat">
+            <label for="poli_priv">He lleigit i acepto la politica de privacitat</label>
+            <input type="checkbox" id="poli_priv" name="politicaprivacitat" required>
+        </div>
+        <input class="boto-enviar" type="submit" value="Enviar">
+    </form>
+    </main>
+    <footer>
+        <div class="info" itemscope itemtype="https://schema.org/BarOrPub">
+            <p class="nom-marca" itemprop="name">El Gremi</p>
+            <p>Tel: <span itemprop="telephone">123456789</span></p>
+            <p class="adr" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                <span class="street-address" itemprop="streetAddress">Carrer Sant Josep 18</span>,
+                <span class="locality" itemprop="addressLocality">Tarragona</span>
+            </p>
+            <p>&copy; 2026 El Gremi Tarragona. Tots els drets reservats.</p>
+        </div>
+        <a href="politica-de-privacitat.html">Politica de privacitat</a>
+    </footer>
+</body>
+</html>
